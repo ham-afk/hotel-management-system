@@ -23,3 +23,10 @@ A desktop application that automates hotel operations: room bookings, billing an
 
 ## What I learned
 Building a GUI with Tkinter, designing a relational database, and connecting a Python front end to MySQL.
+
+## Screenshots
+
+![Admin login](screenshots/1-login.png)
+![Room booking](screenshots/2-room-booking.png)
+![Billing](screenshots/3-billing.png)
+![Cancelled bookings](screenshots/4-cancelled-bookings.png)
